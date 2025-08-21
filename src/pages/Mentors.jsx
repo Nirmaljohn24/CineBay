@@ -27,6 +27,26 @@ const mentors = [
     img: "https://s.saregama.tech/image/c/m/a/2f/88/k-s-ravikumar_1649152505.jpg",
   },
   {
+    name: "Ram",
+    img: "https://img.nowrunning.com/content/Artist/2019/ram-84714/banner.jpg",
+  },
+  {
+    name: "Myskin",
+    img: "https://igimage.indiaglitz.com/tamil/news/mysskin020622_1-9fd.jpg",
+  },
+  {
+    name: "Bala",
+    img: "https://varnam.my/wp-content/uploads/2024/07/director-bala-new-film-rk-suresh-shares-a-transformation-photo-photos-pictures-stills.webp",
+  },
+  {
+    name: "Selva Raghavan",
+    img: "https://media.maalaimalar.com/h-upload/2023/06/12/1896769-sel.webp",
+  },
+  {
+    name: "Thiagarajan Kumararaja",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5uen9igATAZ5LV0EyxDOYDV_kGNwMUXoPKA&s",
+  },
+  {
     name: "Vetri Maaran",
     img: "https://static.toiimg.com/photo/77912401.cms",
   },
@@ -37,10 +57,6 @@ const mentors = [
   {
     name: "Pa. Ranjith",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqs3jsM1yd7qFREortVetppqNP4C4l23ucEA&s",
-  },
-  {
-    name: "S. S. Rajamouli",
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ZQHLBmw-yXXPxONki0sLX-XEU7UMPgU25Q&s",
   },
 ];
 
