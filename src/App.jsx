@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from "react";
 import "./index.css";
+import LogoSpin from "./assets/Cinema_factory.logo.png";
 
 // Utility function to add delay
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -39,7 +40,7 @@ const LoadingLogo = () => (
     <div className="flex flex-col items-center">
       {/* Logo */}
       <img
-        src="src/assets/Cinema_factory.logo.png"
+        src={LogoSpin}
         alt="Loading..."
         className="w-40 h-40 md:w-60 md:h-60 lg:w-72 lg:h-72 object-contain"
       />
