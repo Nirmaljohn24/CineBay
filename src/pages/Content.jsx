@@ -1,63 +1,83 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 
 const Content = () => {
   const [awards, setAwards] = useState(0);
   const [placement, setPlacement] = useState(0);
   const [alumni, setAlumni] = useState(0);
+  const [hasCounted, setHasCounted] = useState(false);
 
-  // Animate International Awards (150+)
+  const statsRef = useRef(null);
+
   useEffect(() => {
-    let start = 0;
-    const end = 150;
-    const duration = 2000;
-    const incrementTime = Math.floor(duration / end);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !hasCounted) {
+            setHasCounted(true);
+            animateNumbers();
+          }
+        });
+      },
+      { threshold: 0.5 } // Trigger when 50% of the section is visible
+    );
 
-    const timer = setInterval(() => {
-      start += 1;
-      setAwards(start);
-      if (start === end) clearInterval(timer);
-    }, incrementTime);
+    if (statsRef.current) {
+      observer.observe(statsRef.current);
+    }
 
-    return () => clearInterval(timer);
-  }, []);
+    return () => {
+      if (statsRef.current) {
+        observer.unobserve(statsRef.current);
+      }
+    };
+  }, [hasCounted]);
 
-  // Animate Placement Record (99%)
-  useEffect(() => {
-    let start = 0;
-    const end = 99;
-    const duration = 2000;
-    const incrementTime = Math.floor(duration / end);
+  const animateNumbers = () => {
+    // Awards
+    let awardStart = 0;
+    const awardEnd = 150;
+    const awardDuration = 2000;
+    const awardIncrementTime = Math.floor(awardDuration / awardEnd);
 
-    const timer = setInterval(() => {
-      start += 1;
-      setPlacement(start);
-      if (start === end) clearInterval(timer);
-    }, incrementTime);
+    const awardTimer = setInterval(() => {
+      awardStart += 1;
+      setAwards(awardStart);
+      if (awardStart === awardEnd) clearInterval(awardTimer);
+    }, awardIncrementTime);
 
-    return () => clearInterval(timer);
-  }, []);
+    // Placement
+    let placementStart = 0;
+    const placementEnd = 99;
+    const placementDuration = 2000;
+    const placementIncrementTime = Math.floor(placementDuration / placementEnd);
 
-  // Animate Alumni (15K+)
-  useEffect(() => {
-    let start = 0;
-    const end = 15000; // 15K
-    const duration = 2000;
-    const incrementTime = Math.floor(duration / (end / 100)); // smoother
+    const placementTimer = setInterval(() => {
+      placementStart += 1;
+      setPlacement(placementStart);
+      if (placementStart === placementEnd) clearInterval(placementTimer);
+    }, placementIncrementTime);
 
-    const timer = setInterval(() => {
-      start += 100; // increment by 100
-      if (start > end) start = end;
-      setAlumni(start);
-      if (start === end) clearInterval(timer);
-    }, incrementTime);
+    // Alumni
+    let alumniStart = 0;
+    const alumniEnd = 15000;
+    const alumniDuration = 2000;
+    const alumniIncrementTime = Math.floor(alumniDuration / (alumniEnd / 100));
 
-    return () => clearInterval(timer);
-  }, []);
+    const alumniTimer = setInterval(() => {
+      alumniStart += 100;
+      if (alumniStart > alumniEnd) alumniStart = alumniEnd;
+      setAlumni(alumniStart);
+      if (alumniStart === alumniEnd) clearInterval(alumniTimer);
+    }, alumniIncrementTime);
+  };
 
   return (
     <div className="px-6 md:px-16 lg:px-24 py-12 bg-white text-gray-900">
       {/* Stats Section */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+      <div
+        ref={statsRef}
+        className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left"
+      >
         <div>
           <h2 className="text-4xl font-bold">
             {awards}

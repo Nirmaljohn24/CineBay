@@ -7,31 +7,31 @@ const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // Lazy load with artificial delay (5 seconds here)
 const Navbar = lazy(() =>
-  delay(5000).then(() => import("./components/Navbar"))
+  delay(2000).then(() => import("./components/Navbar"))
 );
 
 const Banner = lazy(() =>
-  delay(3000).then(() => import("./pages/Banner"))
+  delay(2000).then(() => import("./pages/Banner"))
 );
 
 const Content = lazy(() =>
-  delay(3000).then(() => import("./pages/Content"))
+  delay(2000).then(() => import("./pages/Content"))
 );
 
 const Program = lazy(() =>
-  delay(3000).then(() => import("./pages/Program"))
+  delay(2000).then(() => import("./pages/Program"))
 );
 
 const Mentors = lazy(() =>
-  delay(3000).then(() => import("./pages/Mentors"))
+  delay(2000).then(() => import("./pages/Mentors"))
 );
 
 const Faq = lazy(() =>
-  delay(3000).then(() => import("./pages/Faq"))
+  delay(2000).then(() => import("./pages/Faq"))
 );
 
 const Footer = lazy(() =>
-  delay(3000).then(() => import("./components/Footer"))
+  delay(2000).then(() => import("./components/Footer"))
 );
 
 // Custom fallback (Cinema Logo + Cinematic Spinner)

@@ -47,7 +47,7 @@ function Faq() {
   return (
     <div className="w-full py-10 bg-white">
       <div className="max-w-3xl mx-auto p-6">
-        <h2 className="text-3xl font-bold mb-6 text-gray-800 text-center bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent">
+        <h2 className="text-3xl font-bold mb-6 text-center bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent">
           Frequently Asked Questions
         </h2>
         <div className="space-y-4">

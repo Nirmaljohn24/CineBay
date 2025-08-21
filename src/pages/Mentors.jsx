@@ -51,12 +51,16 @@ const mentors = [
     img: "https://static.toiimg.com/photo/77912401.cms",
   },
   {
-    name: "Lokesh Kanagaraj",
-    img: "https://media.cinemaexpress.com/cinemaexpress%2F2025-07-15%2Fufney2f6%2FLokesh.jpg?w=480&auto=format%2Ccompress",
+    name: "Mari Selvaraj",
+    img: "https://media.maalaimalar.com/h-upload/2023/01/11/1820359-4.webp",
   },
   {
     name: "Pa. Ranjith",
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqs3jsM1yd7qFREortVetppqNP4C4l23ucEA&s",
+  },
+  {
+    name: "Lokesh Kanagaraj",
+    img: "https://media.cinemaexpress.com/cinemaexpress%2F2025-07-15%2Fufney2f6%2FLokesh.jpg?w=480&auto=format%2Ccompress",
   },
 ];
 
