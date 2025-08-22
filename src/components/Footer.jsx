@@ -14,7 +14,7 @@ export default function Footer() {
             className="w-20 h-20 md:w-24 md:h-24 object-cover rounded-full border-2 border-gray-600"
           />
           <div className="mt-4 md:mt-0 flex flex-col">
-            <h1 className="text-2xl sm:text-3xl font-bold text-yellow-400">Cinema Factory</h1>
+            <h1 className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 bg-clip-text text-transparent">Cinema Factory</h1>
             <p className="mt-2 text-sm sm:text-base text-gray-400 leading-relaxed">
               Guiding aspiring junior artists into the world of cinema.
               Our mission is to empower creativity, discipline, and passion for film.
@@ -38,7 +38,7 @@ export default function Footer() {
         <div className="mt-8 md:mt-0">
           <h2 className="text-lg sm:text-xl font-semibold text-yellow-400 mb-4">Contact Us</h2>
           <p className="text-gray-400 mb-2 text-sm sm:text-base">
-            📍 No.271A, 3rd Floor, Maan Sarovar Tower, Scheme Road, Teynampet, Chennai - 600018 India
+            📍 103/9, 5th Floor, David’s Tower 4th Avenue, 8th Ave, Kodambakkam, Chennai, Tamil Nadu 600024
           </p>
           <p className="text-gray-400 mb-2 text-sm sm:text-base">📞 +91 98765 43210</p>
           <p className="text-gray-400 mb-2 text-sm sm:text-base">✉️ contact@cinemafactoryacademy.com</p>

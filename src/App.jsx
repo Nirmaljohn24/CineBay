@@ -30,6 +30,10 @@ const Faq = lazy(() =>
   delay(2000).then(() => import("./pages/Faq"))
 );
 
+const Contact = lazy(() =>
+  delay(2000).then(() => import("./pages/Contact"))
+);
+
 const Footer = lazy(() =>
   delay(2000).then(() => import("./components/Footer"))
 );
@@ -63,6 +67,7 @@ function App() {
           <Program />
           <Faq/>
           <Mentors/>
+          <Contact/>
           <Footer/>
         </main>
       </Suspense>
